@@ -9,6 +9,7 @@ Static landing and legal pages for the Metchi app. Same theme as the app (dark +
 - **privacy.html** – Privacy policy
 - **terms.html** – Terms and conditions
 - **contact.html** – Contact form (front-end only; wire to your backend or email service to receive messages)
+- **child-safety.html** – Child Safety Policy (standards against child sexual abuse and exploitation / CSAE); use this URL for Play Store’s “externally published standards against CSAE” link
 
 ## Structure
 
